@@ -16,7 +16,7 @@ add:
 }
 </style>
 ```
-to the PDF Template  
+to the PDF Template under Settings>Advanced  
 use `<div class="pagebreak"></div>` in StackEdit where the pagebreak should be
 
 [found here](http://forums.markdownpad.com/discussion/143/include-pdf-pagebreak-instructions-in-markdown/p1)

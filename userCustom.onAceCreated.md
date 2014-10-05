@@ -20,12 +20,8 @@ See [Could you add a button to switch to a mode for translation ? · Issue #253]
         $('<style/>').html(styles.join('')).appendTo('head');
     }
  
- 
- 
     userCustom.onCreatePreviewButton = function() {
- 
         var previewContents = $('#preview-contents');
- 
         var button = $('<button class="btn btn-success" title="Trans Mode">TM</button>');
  
         function switchTransMode() {
@@ -51,17 +47,12 @@ See [Could you add a button to switch to a mode for translation ? · Issue #253]
         return button[0];
     };
  
- 
     userCustom.onAceCreated = function(aceEditor) {
- 
         // show line number
         aceEditor.renderer.setShowGutter(true);
  
- 
         require(['mousetrap'], function(mousetrap) {
- 
             var zhTag = ['<span class="zh">', '</span>', 'type trans content here'];
- 
  
             function switchTag(aceEditor, tag) {
                 var selectionRange, selectionString, isEmpty, warperSelectionRange, warperSelectionString, isWraper, cursorPosition;
@@ -96,16 +87,11 @@ See [Could you add a button to switch to a mode for translation ? · Issue #253]
                     }
                     aceEditor.session.doc.replace(selectionRange, tag[0] + selectionString + tag[1]);
                 }
- 
- 
- 
+                
                 cursorPosition = aceEditor.getCursorPosition();
                 selectionRange.start.column = cursorPosition.column - selectionString.length - (isWraper ? 0 : tag[1].length);
                 selectionRange.end.column = cursorPosition.column - (isWraper ? 0 : tag[1].length);
                 aceEditor.selection.setSelectionRange(selectionRange);
- 
- 
- 
             }
  
             mousetrap.bind(['ctrl+1','command+1'], function() {
@@ -114,7 +100,6 @@ See [Could you add a button to switch to a mode for translation ? · Issue #253]
             });
         });
     }
- 
  
 })(userCustom, document, window.localStorage);
 ```

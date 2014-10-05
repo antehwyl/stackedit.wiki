@@ -1,2 +1,2 @@
 <img src="https://stackedit.io/res-min/img/logo.svg" width="100px" /> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sup><sub>**Sponsorship**:</sub></sup> &nbsp;&nbsp;<img src="https://stackedit.io/res-min/img/button.svg" width="100px" />  
-<sub><sub>**Developers: Benoit Schweblin, Pete Eigel (contributor), wiibaa (contributor), Daniel Hug (contributor)**</sub></sub>
+<sub>**Developers: Benoit Schweblin, Pete Eigel (contributor), wiibaa (contributor), Daniel Hug (contributor)**</sub>

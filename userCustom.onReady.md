@@ -1,8 +1,8 @@
 #`onReady`
 
-##[Custom keyboard shortcuts](https://github.com/benweet/stackedit/issues/92)
+##Custom keyboard shortcuts
 
-The following is just one of the first versions of the code, things got more complex at [issue #92](../issues/92).
+The following is just one of the first versions of the code, things got more complex at [Custom keyboard shortcuts · Issue #92](https://github.com/benweet/stackedit/issues/92).
 
 > Type `eq + tab` to get an equation `($$ $$)`, `fr + tab` to get a `fraction (\frac{}{})`, `ma + tab` for a matrix.
 

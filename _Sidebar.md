@@ -4,8 +4,8 @@
 
  - UserCustom extensions
  
-  - [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]
   - [[<code>onAceCreated</code>|userCustom.onAceCreated]]
+  - [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]
   - [[<code>onCreateButton</code>|userCustom.onCreateButton]]
   - [[<code>onCreatePreviewButton</code>|userCustom.onCreatePreviewButton]]
   - [[<code>onEditorPopover</code>|userCustom.onEditorPopover]]

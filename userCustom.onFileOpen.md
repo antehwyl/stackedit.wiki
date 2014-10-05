@@ -3,9 +3,6 @@
 ##Add CSS depending on the file name
 
 ```javascript
-/**
- * Custom CSS on docs
- */ 
 userCustom.onFileOpen = function(){
     
 	var titles = ['{oficial}', '{dummy}'];

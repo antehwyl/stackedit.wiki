@@ -3,7 +3,7 @@
 ##Add a comment number side by side with the author name.
 
 <kbd>  
-![](https://cloud.githubusercontent.com/assets/1542052/4517836/d0b47d56-4c5b-11e4-8393-77dba0a14176.png)</kbd>
+![](https://cloud.githubusercontent.com/assets/1542052/4517841/53ba9b4a-4c5c-11e4-9698-20fe0b08285e.png)</kbd>
 
 Related: [Issue #559](../issues/559)
 

@@ -1,7 +1,5 @@
  **[[Home|Home]]**
 
- - *[[Web utilities|Web utilities]]*
-
  - *[[Templates|Templates]]*
 
  - *UserCustom extensions*
@@ -15,3 +13,5 @@
   - [[<code>onPagedownConfigure</code>|userCustom.onPagedownConfigure]]
   - [[<code>onPreviewFinished</code>|userCustom.onPreviewFinished]]
   - [[<code>onReady</code>|userCustom.onReady]]
+
+ - *[[Web utilities|Web utilities]]*

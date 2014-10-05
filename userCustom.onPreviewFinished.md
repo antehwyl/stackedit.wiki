@@ -1,11 +1,12 @@
 #`onPreviewFinished`
 
+#Internal linking between StackEdit documents
+
+Using an escaped URL format `[Link](Title%20of%20the%20Document)`.
+
+See [open another document by clicking on link rather than "select document" · Issue #195 · benweet/stackedit](https://github.com/benweet/stackedit/issues/195)
+
 ```javascript
-/**
- * Open another document by clicking on link
- * https://github.com/benweet/stackedit/issues/195
- * {merged with /issues/118} 
- */
 userCustom.onPreviewFinished = function() {
 	doRender();
     $('#preview-contents a').click(function(e) {

@@ -1,6 +1,6 @@
 #`onCreateButton`
 
-Create a button to jump *easily* to the UserCustom Extension text box inside Settings > Extensions > UserCustom extension. With one click, it will make 4 clicks, scroll the window down and select all the text in the textarea. It's just a matter of pasting our custom code.
+Create a button to jump *easily* to the UserCustom Extension text box inside <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kbd>UserCustom extension</kbd>. With one click, it will execute 4 clicks, scroll the window down and select all the text in the textarea. It's just a matter of pasting our custom code.
 
 <kbd>  
 ![](https://cloud.githubusercontent.com/assets/1542052/4517692/f362f8f4-4c4d-11e4-9d22-d8e8e38b3b9d.png)</kbd>

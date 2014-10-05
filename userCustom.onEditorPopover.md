@@ -15,10 +15,9 @@ userCustom.onEditorPopover = function() {
             $('.comments-popover .popover .discussion-comment-list .comment-block').each(function(){
                 var text = $(this).find('.comment-author');
                 text.html( '<i class="icon-comment"></i>' + text.text() + '<span style="color: #DEDEDE;font-weight:normal">:' + count + '</span>' );
-                console.log(count,text)
                 count++;
             });
         }
-    }, 500 );
+    }, 1000 );
 };
 ```

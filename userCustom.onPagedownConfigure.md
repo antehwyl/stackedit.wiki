@@ -49,10 +49,9 @@ See [Add Stack Exchange flavored syntax · Issue #361](https://github.com/benwee
 userCustom.onPagedownConfigure = function(editor) {
     var converter = editor.getConverter();
     converter.hooks.chain("preConversion", function(text) {
-        text = text.replace(/<!-- language: lang-javascript -->/g, '```javascript' );
-        text = text.replace(/<!-- language: lang-php -->/g, '```php' );
-        text = text.replace(/<!-- end -->/g, '```' );
-
+        text = text.replace(/(\r\n|\r|\n)<!-- language: lang-javascript -->/g, '\r```javascript' );
+        text = text.replace(/(\r\n|\r|\n)<!-- language: lang-php -->/g, '\r```php' );
+        text = text.replace(/(\r\n|\r|\n)<!-- end -->/g, '\r```' );
         return text;
     });
 };

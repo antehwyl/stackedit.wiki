@@ -4,9 +4,6 @@
 ##[[Templates|Templates]]
 Exporting to HTML and PDF.
 
-##[[Web utilities|Web utilities]]
-Bookmarklets, Userscripts, Browser extensions and Web apps.
-
 ##UserCustom extensions
 Allow users to implement their own extension. Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kbd>UserCustom extension</kbd>.
 
@@ -19,3 +16,6 @@ Allow users to implement their own extension. Accessible through <kbd>Settings</
 - [[<code>onPagedownConfigure</code>|userCustom.onPagedownConfigure]]
 - [[<code>onPreviewFinished</code>|userCustom.onPreviewFinished]]
 - [[<code>onReady</code>|userCustom.onReady]]
+
+##[[Web utilities|Web utilities]]
+Bookmarklets, Userscripts, Browser extensions and Web apps.

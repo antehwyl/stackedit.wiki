@@ -1,0 +1,37 @@
+#`onCreatePreviewButton`
+
+##Preview button with theme switcher
+
+<kbd>  
+![](https://cloud.githubusercontent.com/assets/1542052/4517576/f54789ae-4c44-11e4-89a2-967cf7379bb5.png)</kbd>
+
+<sup>Developer note: I just copied the HTML from the settings page and the dropdown worked with live preview. Only later I noticed that this breaks the original dropdown on the Settings section. The CSS rule will hide that.</sup>
+
+```javascript
+(function(userCustom, document, localStorage) {
+ 
+    userCustom.onReady = function() {
+        var styles = [];
+        styles.push('#tabpane-settings-basic .form-group:nth-of-type(2) {display:none}');
+        $('<style/>').html(styles.join('')).appendTo('head');       
+    }
+ 
+    userCustom.onCreatePreviewButton = function() {
+        var previewContents = $('#preview-contents');
+        
+        var button = $('<select id="input-settings-theme" class="form-control"><option value="blue" selected>Blue</option><option value="default">Default</option><option value="gray">Gray</option><option value="night">Night</option><option value="school">School</option></select>');
+        
+        setTimeout( function(){ // only works with this
+            var saved = localStorage.getItem('themeV4');
+            $('#input-settings-theme').val(saved); 
+        }, 500);
+        
+        button.on('change', function() {
+            localStorage.setItem('themeV4', $(this).val() );
+        });
+        
+        return button[0];
+    };
+ 
+})(userCustom, document, window.localStorage);
+```

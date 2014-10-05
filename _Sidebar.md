@@ -1,8 +1,10 @@
- - [[Web utilities|Web utilities]]
+ **[[Home|Home]]**
 
- - [[Templates|Templates]]
+ - *[[Web utilities|Web utilities]]*
 
- - UserCustom extensions
+ - *[[Templates|Templates]]*
+
+ - *UserCustom extensions*
  
   - [[<code>onAceCreated</code>|userCustom.onAceCreated]]
   - [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]

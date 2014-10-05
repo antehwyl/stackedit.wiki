@@ -19,7 +19,7 @@ userCustom.onFileOpen = function(){
 
 ##Inspect each file publisher and sync information. 
 
-Full code at [issue #539](../../issues/539).
+Full code at [issue #539](../issues/539).
 
 ```javascript
 userCustom.onFileOpen = function ( fileDesc, textContent ) {

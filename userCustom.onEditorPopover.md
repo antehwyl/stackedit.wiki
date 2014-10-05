@@ -21,3 +21,15 @@ userCustom.onEditorPopover = function() {
     }, 1000 );
 };
 ```
+
+And the CSS to expand the comments box:
+
+```javascript
+userCustom.onReady = function() {
+    $('head').append('<style id="title-css">\
+        #preview-contents {color: green} .thm {border:solid 1px #ccc;}\
+        .comments-popover .popover { max-width: 400px !important; width: 400px; }\
+        .comments-popover .popover .popover-content .scrollport { max-height: 360px !important; }\
+        .comments-popover .popover .popover-content { height: 360px; max-height: 360px; }</style>');   
+}
+```

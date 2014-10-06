@@ -6,7 +6,6 @@ Adds a dropdown where we can add snippets or wrapping blocks to be inserted in t
 
 ```javascript
 (function(userCustom, document, localStorage) {
- // https://github.com/benweet/stackedit/issues/163
     /**
      * Insert text at caret
      * (not sure if all of this is needed but was the only one I found, looks like the thing is IExFF)

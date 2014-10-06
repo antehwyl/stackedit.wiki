@@ -1,4 +1,4 @@
-#`onFileOpen`
+#[`onFileOpen`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#file-operation-events "see documentation")
 
 ##Add CSS depending on the file name
 

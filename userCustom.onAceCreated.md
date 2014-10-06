@@ -1,4 +1,4 @@
-#`onAceCreated`
+#[`onAceCreated`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#ace-events "see documentation")
 
 ##Jump to begin and end of line
 Using <kbd>Ctrl</kbd> + <kbd>A</kbd> and <kbd>Ctrl</kbd> + <kbd>E</kbd> to jump to beginning or end of line. See [Home/end keyboard shortcuts on Mac · Issue #225](https://github.com/benweet/stackedit/issues/225).

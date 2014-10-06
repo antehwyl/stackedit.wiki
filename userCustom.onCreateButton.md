@@ -26,4 +26,6 @@ userCustom.onCreateButton = function() {
 See 
 
  - [Feature request: Support for user-defined code snippets · Issue #163](https://github.com/benweet/stackedit/issues/163) 
+ - [Direct links to published documents · Issue #539](https://github.com/benweet/stackedit/issues/539)
+ - [Add CSS only to some documents · Issue #546](https://github.com/benweet/stackedit/issues/546)
  - [How to create two buttons with onCreateButton? · Issue #547](https://github.com/benweet/stackedit/issues/547)

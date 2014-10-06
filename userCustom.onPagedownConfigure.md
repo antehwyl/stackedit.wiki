@@ -1,4 +1,4 @@
-#`onPagedownConfigure`
+#[`onPagedownConfigure`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#pagedown-events "see documentation")
 
 ##Shortcodes
 See [How to create 'simplelinks' in stackedit? · Issue #401](https://github.com/benweet/stackedit/issues/401)

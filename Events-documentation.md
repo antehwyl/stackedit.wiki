@@ -1,3 +1,7 @@
+##Check the usage examples on the sidebar. 
+
+###Direct links to the documentation.
+
 * [Architecture documentation](../blob/master/doc/developer-guide.md#architecture)
 	* [core](../blob/master/doc/developer-guide.md#core)
 	* [fileMgr](../blob/master/doc/developer-guide.md#filemgr)

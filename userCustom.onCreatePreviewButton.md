@@ -1,4 +1,4 @@
-#`onCreatePreviewButton`
+#[`onCreatePreviewButton`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#ui-layout-events "see documentation")
 
 ##Preview button with theme switcher
 

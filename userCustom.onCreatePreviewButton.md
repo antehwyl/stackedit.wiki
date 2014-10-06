@@ -35,3 +35,16 @@
  
 })(userCustom, document, window.localStorage);
 ```
+
+##Add two buttons
+[Icons](https://stackedit.io/res/libs/fontello/demo.html)
+```javascript
+userCustom.onCreatePreviewButton = function() {
+    var elements = '<div>'
+        + '<button class="btn btn-success" id="bt-rocket"><i class="icon-rocket"></i></button>'
+        + '<button class="btn btn-success" id="bt-menu"><i class="icon-menu"></i></button>'
+        + '</div>';
+    return $(elements)[0];
+};
+```
+![](https://cloud.githubusercontent.com/assets/1542052/4521071/6907c5fe-4d06-11e4-86da-89403f5fbe3f.png)

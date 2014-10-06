@@ -1,4 +1,4 @@
-#`onEditorPopover`
+#[`onEditorPopover`](https://github.com/benweet/stackedit/blob/f43e33a961a2a3ca9b5bc5f88a110aadbacde07a/public/res/eventMgr.js#L207 "see code")
 
 ##Add a comment number side by side with the author name.
 

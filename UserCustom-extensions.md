@@ -1,3 +1,7 @@
+UserCustom extensions allow users to implement their own extension.  
+Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kbd>UserCustom extension</kbd>.
+
+---
 #Insert snippets and wrap words with custom text
 Adds a dropdown where we can add snippets or wrapping blocks to be inserted in the editor.
 
@@ -77,13 +81,13 @@ Adds a dropdown where we can add snippets or wrapping blocks to be inserted in t
     userCustom.onReady = function() {
         var ddwn = '<ul class="nav left-buttons">'
         		 + '<li class="wmd-button-group4 btn-group">'
-        		 + '<select id="my-snippets" class="form-control">'
-        		 + '<option value="default">snippets</option>'
-        		 + '<option value="js">JS</option>'
-         		 + '<option value="php">PHP</option>'
-         		 + '<option value="kbd">kbd</option>'
-         		 + '<option value="lorem">Lorem ipsum</option>'
-         		 + '<option value="today">Today</option>'
+        		 + '  <select id="my-snippets" class="form-control">'
+        		 + '    <option value="default">snippets</option>'
+        		 + '    <option value="js">JS</option>'
+         		 + '    <option value="php">PHP</option>'
+         		 + '    <option value="kbd">kbd</option>'
+         		 + '    <option value="lorem">Lorem ipsum</option>'
+         		 + '    <option value="today">Today</option>'
         		 + '</select></li></ul>';
         		 
         var snipps = {

@@ -5,15 +5,7 @@ Create a button to jump *easily* to the UserCustom Extension text box inside <kb
 <kbd>  
 ![](https://cloud.githubusercontent.com/assets/1542052/4517692/f362f8f4-4c4d-11e4-9d22-d8e8e38b3b9d.png)</kbd>
 
-See [Feature request: Support for user-defined code snippets · Issue #163](https://github.com/benweet/stackedit/issues/163) and [How to create two buttons with onCreateButton? · Issue #547](https://github.com/benweet/stackedit/issues/547)
-
 ```javascript
-/**
- * Custom button on top menu
- * https://github.com/benweet/stackedit/issues/163
- * 
- * Easy access to the User Custom code.
- */
 userCustom.onCreateButton = function() {
     var button = $('<button class="btn btn-success" title="Open UserCustom extension box"><i class="icon-cog-alt"></i></button>');
     button.click(function() {
@@ -30,3 +22,8 @@ userCustom.onCreateButton = function() {
     return button[0];
 };
 ```
+
+See 
+
+ - [Feature request: Support for user-defined code snippets · Issue #163](https://github.com/benweet/stackedit/issues/163) 
+ - [How to create two buttons with onCreateButton? · Issue #547](https://github.com/benweet/stackedit/issues/547)

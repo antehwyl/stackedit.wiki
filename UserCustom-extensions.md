@@ -79,6 +79,9 @@ Adds a dropdown where we can add snippets or wrapping blocks to be inserted in t
      } 
      
     userCustom.onReady = function() {
+        if( location.pathname === '/viewer' )
+            return;
+
         var ddwn = '<ul class="nav left-buttons">'
         		 + '<li class="wmd-button-group4 btn-group">'
         		 + '  <select id="my-snippets" class="form-control">'

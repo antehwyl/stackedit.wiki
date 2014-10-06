@@ -1,7 +1,8 @@
 #Insert snippets and wrap words with custom text
 Adds a dropdown where we can add snippets or wrapping blocks to be inserted in the editor.
 
-![](https://cloud.githubusercontent.com/assets/1542052/4522532/5833b5de-4d2a-11e4-85b1-a03298bf276a.png)
+<kbd>  
+![](https://cloud.githubusercontent.com/assets/1542052/4522532/5833b5de-4d2a-11e4-85b1-a03298bf276a.png)</kbd>
 
 
 ```javascript
@@ -66,7 +67,7 @@ Adds a dropdown where we can add snippets or wrapping blocks to be inserted in t
          var today = new Date();
          var dd = today.getDate()
              dd = (dd<10) ? '0' + dd : dd;
-         var mm = today.getMonth()+1, //January is 0!
+         var mm = today.getMonth() + 1, // January is 0
              mm = (mm<10) ? '0' + mm : mm;
          var yyyy = today.getFullYear();
          

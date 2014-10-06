@@ -6,7 +6,7 @@
 
  - *[[Web utilities|Web utilities]]*
 
-**[[Events examples|Events documentation]]**
+**[[Events documentation (examples)|Events documentation]]**
 
  - *Core events*
 

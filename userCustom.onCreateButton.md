@@ -1,4 +1,4 @@
-#`onCreateButton`
+#[`onCreateButton`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#ui-layout-events "see documentation")
 
 Create a button to jump *easily* to the UserCustom Extension text box inside <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kbd>UserCustom extension</kbd>. With one click, it will execute 4 clicks, scroll the window down and select all the text in the textarea. It's just a matter of pasting our custom code.
 

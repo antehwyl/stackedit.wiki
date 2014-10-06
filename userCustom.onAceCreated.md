@@ -1,8 +1,25 @@
 #`onAceCreated`
 
+##Jump to begin and end of line
+Using <kbd>Ctrl</kbd> + <kbd>A</kbd> and <kbd>Ctrl</kbd> + <kbd>E</kbd> to jump to beginning or end of line. See [Home/end keyboard shortcuts on Mac · Issue #225](https://github.com/benweet/stackedit/issues/225).
+
+```javascript
+userCustom.onAceCreated = function(aceEditor) {
+    aceEditor.commands.addCommand({
+        name: 'customlinestart',
+        bindKey: "Ctrl-A",
+        exec: function(editor) { editor.navigateLineStart(); },
+    });
+    aceEditor.commands.addCommand({
+        name: 'customlineend',
+        bindKey: "Ctrl-E",
+        exec: function(editor) { editor.navigateLineEnd(); },
+    });
+};
+```
 ##Translator mode - Two column preview panel
 
-See [Could you add a button to switch to a mode for translation ? · Issue #253](https://github.com/benweet/stackedit/issues/253)
+See [Could you add a button to switch to a mode for translation ? · Issue #253](https://github.com/benweet/stackedit/issues/253).
 
 ```javascript
 (function(userCustom, document, localStorage) {

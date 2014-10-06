@@ -1,4 +1,4 @@
-#`onReady`
+#[`onReady`](https://github.com/benweet/stackedit/blob/master/doc/developer-guide.md#core-events "see documentation")
 
 ##Custom keyboard shortcuts
 

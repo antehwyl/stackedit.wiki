@@ -29,4 +29,4 @@
  - *Comments events*  
  ![][1] [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]
 
- [1]: http://i.imgur.com/iW1jzQW.png
+ [1]: http://i.imgur.com/iW1jzQW.png?2

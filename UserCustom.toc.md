@@ -17,8 +17,6 @@ Clone the TOC box and fix it on the top right of the window. The clone is hidden
 */
 userCustom.onReady = function() {
     setTimeout(doCloneToc,500);
-    $('#btn-fast-config').click(openSettings);
-    $('#btn-save-config').click(saveSettings);
 }
 
 /**

@@ -1,4 +1,5 @@
-#Create a fixed TOC navigator
+#[[UserCustom extensions|UserCustom extensions]]
+##Create a fixed TOC navigator
 Clone the TOC box and fix it on the top right of the window. The clone is hidden by default, just mouseover that it appears.
 
 ![cloned toc box](https://cloud.githubusercontent.com/assets/1542052/4549015/e6895534-4e59-11e4-931d-89733b95d55c.png)

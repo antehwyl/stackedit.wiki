@@ -1,42 +1,32 @@
  **[[Home|Home]]**
 
- - *[[Templates|Templates]]*
-
- - *[[UserCustom extensions|UserCustom extensions]]*
-
+ - *[[Templates|Templates]]*  
+ - *[[UserCustom extensions|UserCustom extensions]]*  
  - *[[Web utilities|Web utilities]]*
 
 **[[Events documentation (examples)|Events documentation]]**
 
- - *Core events*
+ - *Core events*  
+ ![][1] [[<code>onReady</code>|userCustom.onReady]]
 
-  - [[<code>onReady</code>|userCustom.onReady]]
+ - *File Operation events*  
+ ![][1] [[<code>onFileOpen</code>|userCustom.onFileOpen]]
 
- - *File Operation events*
+ - *UI Layout events*  
+ ![][1] [[<code>onCreateButton</code>|userCustom.onCreateButton]]  
+ ![][1] [[<code>onCreatePreviewButton</code>|userCustom.onCreatePreviewButton]]
 
-  - [[<code>onFileOpen</code>|userCustom.onFileOpen]]
+ - *Pagedown events*  
+ ![][1] [[<code>onPagedownConfigure</code>|userCustom.onPagedownConfigure]]  
+ ![][1] [[<code>onPreviewFinished</code>|userCustom.onPreviewFinished]]
 
- - *UI Layout events*
+ - *ACE events*  
+ ![][1] [[<code>onAceCreated</code>|userCustom.onAceCreated]]
 
-  - [[<code>onCreateButton</code>|userCustom.onCreateButton]]
-  - [[<code>onCreatePreviewButton</code>|userCustom.onCreatePreviewButton]]
+ - *Editor events*  
+ ![][1] [[<code>onEditorPopover</code>|userCustom.onEditorPopover]]
 
- - *Pagedown events*
+ - *Comments events*  
+ ![][1] [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]
 
-  - [[<code>onPagedownConfigure</code>|userCustom.onPagedownConfigure]]
-  - [[<code>onPreviewFinished</code>|userCustom.onPreviewFinished]]
-
-
- - *ACE events*
-
-
-  - [[<code>onAceCreated</code>|userCustom.onAceCreated]]
-
- - *Editor events*
-
-  - [[<code>onEditorPopover</code>|userCustom.onEditorPopover]]
-
- - *Comments events*
-
-  - [[<code>onCommentsChanged</code>|userCustom.onCommentsChanged]]
-
+ [1]: http://i.imgur.com/iW1jzQW.png

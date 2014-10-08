@@ -1,5 +1,5 @@
 #[[UserCustom extensions|UserCustom extensions]]
-###Add checkbox display using gitHub syntax
+###Add checkbox display using GitHub syntax
 
 Using [fontello icons](http://benweet.github.io/stackedit/res/libs/fontello/demo.html). It shows like this
 ![checkbox_icons](https://cloud.githubusercontent.com/assets/4989990/3287354/71d4e2b4-f556-11e3-9ec8-cada923bf9f6.jpg)

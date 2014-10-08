@@ -11,3 +11,6 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
 
  - **[[Create a fixed TOC navigator|UserCustom.toc]]**  
  Clone the TOC box and fix it on the top right of the window.
+
+ - **[[Add checkbox display|UserCustom.tasklist]]**  
+ Add checkbox display/tasks list using GitHub syntax.

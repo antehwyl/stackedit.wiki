@@ -12,6 +12,12 @@ Clone the TOC box and fix it on the top right of the window. The clone is hidden
 * Creates a copy of the TOC and fixes it to the top left
 */
 
+/* Start with subitems open or closed */
+var start_toc_open = true;
+
+/* Remove TOC icon from SE sidebar */
+var hide_original_toc = true;
+
 /**
 * Startup
 */
@@ -30,21 +36,27 @@ userCustom.onFileOpen = function ( fileDesc, textContent ) {
 * Create the clone
 */
 function doCloneToc() {
+    // Hide toc from bar
+    if( hide_original_toc )
+        $('.extension-preview-buttons.animate').find('.table-of-contents').parent().parent().hide();
+
+    // do clone
     $('.extension-preview-buttons.animate').find('.table-of-contents').parent()
         .clone().prependTo('.layout-wrapper-l2').attr('id','my-toc');
     $('<i class="icon-list"></i>').prependTo('#my-toc');
     $('#my-toc h3,#my-toc hr').remove();
     $('#my-toc')
-        .mouseover(function() {
+        .hover(function() {
             if ( $('#my-toc ul li').length > 0 ) {
                 $('i.icon-list', this).addClass('i-list-right');
-            	$(this).css({'opacity':1,'right':'-2px'});
+                $(this).stop().animate({ 'opacity':1, 'right':'-2px' }, 200 );
         	}
-        })
-        .mouseout(function() {
-            if ( $('#my-toc ul li').length > 0 ) {
-                $('i.icon-list', this).removeClass('i-list-right');
-        	    $(this).css({'opacity':.65,'right':'-240px'});
+        },function() {
+            if ( $('#my-toc ul li').length > 0 ) { 
+                $(this).stop()
+                    .animate({ 'opacity':.65, 'right':'-240px' }, 400, function(){ 
+                        $('i.icon-list', this).removeClass('i-list-right');
+                    });
     	    }
         });
 
@@ -81,7 +93,7 @@ function doUpdateTocIcons() {
 		$('#my-toc .toc li').each( function(){ 
 			if( $(this).find('ul').length > 0 ) {
 			    // First level starts open
-				if( !$(this).parent().parent().hasClass('toc') ) {
+				if( !$(this).parent().parent().hasClass('toc') && !start_toc_open ) {
 				    $(this).prepend('<i class="icon-angle-right" />'); 
 				    $(this).find('ul').toggle();
 				} else {

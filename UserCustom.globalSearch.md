@@ -1,8 +1,7 @@
-
 #[[UserCustom extensions|UserCustom extensions]]
 ###Global search in documents
 
-By default, StackEdit only searches document titles. This extension creates a button on the sidebar menu that opens a global search dialog box.
+By default, StackEdit only searches document titles. This extension creates a button on the sidebar menu that opens a global search dialog box. The first match on the document is highlighted, and clicking the document title opens it.
 
 <kbd>  
 ![stackedit editor](https://cloud.githubusercontent.com/assets/1542052/4778478/f5e8b286-5bec-11e4-89d5-d6f99dae8469.jpg)</kbd>

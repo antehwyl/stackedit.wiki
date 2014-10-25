@@ -14,3 +14,6 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
 
  - **[[Add checkbox display|UserCustom.tasklist]]**  
  Add checkbox display/tasks list using GitHub syntax.
+
+ - **[[Global search|UserCustom.globalSearch]]**  
+ Search any text in all documents.

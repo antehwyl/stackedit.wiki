@@ -6,7 +6,7 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
 
 ##User's contributed extensions:
 
- - **[[Insert snipetts dropdown|UserCustom.snippets]]**  
+ - **[[Insert snipets dropdown|UserCustom.snippets]]**  
  Creates a dropdown in the editor menu to insert wrapping blocks `<kbd>Selected text</kbd>` and pure text snippets (eg, "Lorem ipsum").
 
  - **[[Create a fixed TOC navigator|UserCustom.toc]]**  

@@ -1,7 +1,7 @@
 #[[UserCustom extensions|UserCustom extensions]]
 ###Auto-link Bible references
 
-Impliments [RefTagger](http://reftagger.com/) in the preview panel. Each Bible reference will be linked to that particular bible passage offsite. You can also mouse over a each link for a preview:
+Implements [RefTagger](http://reftagger.com/) in the preview panel. Each Bible reference will be linked to that particular Bible passage offsite. You can also mouse over each link for a preview:
 
 [![RefTagger in StackEdit][1]][1]
 

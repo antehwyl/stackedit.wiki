@@ -17,3 +17,6 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
 
  - **[[Global search|UserCustom.globalSearch]]**  
  Search any text in all documents.
+
+ - **[[Auto-link Bible references|UserCustom.reftagger]]**  
+Impliments [RefTagger](http://reftagger.com/) in the preview panel.

@@ -9,9 +9,10 @@ Implements [RefTagger](http://reftagger.com/) in the preview panel. Each Bible r
 ```javascript
 // config
 window.refTagger = {
-	settings: {
-		noSearchClassNames: ['editor-content', 'navbar']
-	}
+    settings: {
+        noSearchClassNames: ['editor-content', 'navbar'],			
+        tagChapters: true
+    }
 };
 
 // create <script>
@@ -23,7 +24,7 @@ var firstScript = document.getElementsByTagName('script')[0];
 firstScript.parentNode.insertBefore(refTaggerScript, firstScript);
 
 userCustom.onPreviewFinished = function() {
-	refTagger.tag();
+    refTagger.tag();
 };
 ```
 

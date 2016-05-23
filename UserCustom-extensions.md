@@ -20,3 +20,6 @@ Accessible through <kbd>Settings</kbd> &raquo; <kbd>Extensions</kbd> &raquo; <kb
 
  - **[[Auto-link Bible references|UserCustom.reftagger]]**  
  Implements [RefTagger](http://reftagger.com/) in the preview panel.
+
+ - **[[Add image size control|UserCustom.adjustImageSize]]**  
+ Makes the image size adjustable, using a `=WidthxHeight` syntax.

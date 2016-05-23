@@ -50,8 +50,6 @@ userCustom.onPagedownConfigure = function(editor) {
             imageAltText = '\\[([^\\]]+)\\]',
             imageSpecs = '\\(' + url + '(?:\\s+)' + title + dimensions + '\\)';
 
-        console.info(imageStartSymbol + imageAltText + imageSpecs);
-
         var image = new RegExp(imageStartSymbol + imageAltText + imageSpecs, 'ig');
 
 	editor.getConverter().hooks.chain('preConversion', function(markdown){

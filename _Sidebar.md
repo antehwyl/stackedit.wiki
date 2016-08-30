@@ -5,6 +5,7 @@
  - *[[Templates|Templates]]*  
  - *[[UserCustom extensions|UserCustom extensions]]*  
  - *[[Web utilities|Web utilities]]*
+ - *[[Install On Debian 8|Install Debian 8]]*
 
 **[[Events documentation examples|Events documentation]]**
 
